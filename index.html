@@ -3,46 +3,115 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Shivnath Gupta — CS Student &amp; Full-Stack Builder</title>
+
+    <title>Shivnath Gupta | Computer Science Student Portfolio</title>
     <meta
       name="description"
-      content="Shivnath Gupta is a B.Tech CS student building real, deployed software — including UNiMART, a full-stack e-commerce app with REST APIs, auth and a database." />
+      content="Portfolio of Shivnath Gupta, a B.Tech CSE student. Projects including UNiMART, a full-stack e-commerce app, plus Java DSA practice and learning progress."
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
     <meta name="theme-color" content="#131210" />
-
-     <!-- Open Graph -->
-    <meta property="og:title" content="Shivnath Gupta — CS Student & Full-Stack Builder" />
-    <meta
-      property="og:description"
-      content="Building real, deployed software while learning — see the projects, the progress log, and the CV." />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary" />
-
-    <link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml" />
     <link rel="canonical" href="https://sng.com.np/" />
 
+    <!-- Open Graph -->
+    <meta property="og:site_name" content="Shivnath Gupta" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://sng.com.np/" />
+    <meta
+      property="og:title"
+      content="Shivnath Gupta | Computer Science Student Portfolio"
+    />
+    <meta
+      property="og:description"
+      content="Projects, progress log, DSA practice and learning notes of a B.Tech Computer Science student."
+    />
+    <meta property="og:image" content="https://sng.com.np/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:type" content="image/png" />
+    <meta
+      property="og:image:alt"
+      content="Shivnath Gupta, B.Tech Computer Science student. Build, Solve, Learn."
+    />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Shivnath Gupta | Computer Science Student Portfolio"
+    />
+    <meta
+      name="twitter:description"
+      content="Projects, progress log, DSA practice and learning notes."
+    />
+    <meta name="twitter:image" content="https://sng.com.np/og-image.png" />
+    <meta
+      name="twitter:image:alt"
+      content="Shivnath Gupta, B.Tech Computer Science student. Build, Solve, Learn."
+    />
+
+    <!-- Icons -->
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="48x48"
+      href="/assets/icons/favicon-48.png"
+    />
+    <link rel="icon" type="image/svg+xml" href="/assets/icons/icon.svg" />
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png" />
+
+    <!-- Fonts + CSS -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&family=Press+Start+2P&display=swap"
-      rel="stylesheet" />
-
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="css/style.css" />
 
+    <!-- Structured data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://sng.com.np/#website",
+            "name": "Shivnath Gupta",
+            "alternateName": "SNG",
+            "url": "https://sng.com.np/",
+            "inLanguage": "en"
+          },
+          {
+            "@type": "Person",
+            "@id": "https://sng.com.np/#person",
+            "name": "Shivnath Gupta",
+            "url": "https://sng.com.np/",
+            "description": "B.Tech Computer Science student building web projects and practising data structures and algorithms in Java.",
+            "sameAs": [
+              "https://github.com/codexshiv-dev",
+              "https://www.linkedin.com/in/shiv-nath-g-660b09253/"
+            ]
+          }
+        ]
+      }
+    </script>
 
+    <!-- Theme init (keep as is) -->
     <script>
       (function () {
         var saved = localStorage.getItem("theme");
         var wantsLight =
           saved === "light" ||
-          (!saved && window.matchMedia("(prefers-color-scheme: light)").matches);
+          (!saved &&
+            window.matchMedia("(prefers-color-scheme: light)").matches);
         if (wantsLight) document.documentElement.classList.add("light-init");
       })();
     </script>
   </head>
-
   <body>
     <div class="texture" aria-hidden="true"></div>
-
 
     <div class="nav-shell">
       <nav class="nav" aria-label="Primary">
@@ -56,13 +125,32 @@
           <a href="#contact" data-nav>Contact</a>
         </div>
         <div class="nav-tools">
-          <button class="icon-btn" id="themeToggle" aria-label="Toggle light and dark theme">
-            <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <button
+            class="icon-btn"
+            id="themeToggle"
+            aria-label="Toggle light and dark theme"
+          >
+            <svg
+              id="themeIcon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+            >
               <path d="M21 12.5A8.5 8.5 0 1 1 11.5 3a7 7 0 0 0 9.5 9.5Z" />
             </svg>
           </button>
-          <button class="icon-btn nav-menu-btn" id="menuBtn" aria-label="Open menu">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <button
+            class="icon-btn nav-menu-btn"
+            id="menuBtn"
+            aria-label="Open menu"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+            >
               <path d="M4 7h16M4 12h16M4 17h16" />
             </svg>
           </button>
@@ -79,7 +167,6 @@
       <a href="#contact" data-nav>Contact</a>
     </div>
 
-
     <header class="hero" id="top">
       <div class="wrap hero-grid">
         <div>
@@ -87,11 +174,13 @@
           <h1>I ship the things<br />I'm still learning.</h1>
           <p class="hero-sub">
             Second-year CS student who took an e-commerce app from a static
-            frontend to a working client&ndash;server system &mdash; REST APIs, auth, a
-            database, and a live checkout flow &mdash; built while learning each
-            piece.
+            frontend to a working client&ndash;server system &mdash; REST APIs,
+            auth, a database, and a live checkout flow &mdash; built while
+            learning each piece.
           </p>
-          <p class="hero-role mono"><span id="typingRole"></span><span class="cursor">_</span></p>
+          <p class="hero-role mono">
+            <span id="typingRole"></span><span class="cursor">_</span>
+          </p>
           <div class="hero-actions">
             <a href="#work" class="btn btn-solid">View work</a>
             <a href="cv.html" class="btn btn-line">View CV</a>
@@ -124,17 +213,18 @@
       </div>
     </header>
 
-
     <section id="work">
       <div class="wrap">
         <div class="section-head reveal">
           <div>
-            <span class="section-kicker"><span class="n">01</span> / Selected work</span>
+            <span class="section-kicker"
+              ><span class="n">01</span> / Selected work</span
+            >
             <h2>Real applications, not exercises</h2>
           </div>
           <p class="lede">
-            Live where possible, source always linked. Status is shown
-            honestly &mdash; nothing here is claimed as finished unless it is.
+            Live where possible, source always linked. Status is shown honestly
+            &mdash; nothing here is claimed as finished unless it is.
           </p>
         </div>
 
@@ -143,12 +233,13 @@
       </div>
     </section>
 
-
     <section id="log">
       <div class="wrap">
         <div class="section-head reveal">
           <div>
-            <span class="section-kicker"><span class="n">02</span> / Progress log</span>
+            <span class="section-kicker"
+              ><span class="n">02</span> / Progress log</span
+            >
             <h2>What each stage actually covered</h2>
           </div>
           <p class="lede">
@@ -160,12 +251,13 @@
       </div>
     </section>
 
-
     <section id="problems">
       <div class="wrap">
         <div class="section-head reveal">
           <div>
-            <span class="section-kicker"><span class="n">03</span> / Problem solving</span>
+            <span class="section-kicker"
+              ><span class="n">03</span> / Problem solving</span
+            >
             <h2>DSA practice, in Java</h2>
           </div>
           <p class="lede">
@@ -181,7 +273,9 @@
       <div class="wrap">
         <div class="section-head reveal">
           <div>
-            <span class="section-kicker"><span class="n">04</span> / Currently</span>
+            <span class="section-kicker"
+              ><span class="n">04</span> / Currently</span
+            >
             <h2>What's actively in progress</h2>
           </div>
         </div>
@@ -189,28 +283,29 @@
       </div>
     </section>
 
-
     <section id="remote">
       <div class="wrap reveal" id="remotePanelWrap"></div>
     </section>
-
 
     <section id="cv">
       <div class="wrap cv-cta reveal">
         <div>
           <h2>Want the full breakdown?</h2>
-          <p>Education, skills and project details in one clean, printable page.</p>
+          <p>
+            Education, skills and project details in one clean, printable page.
+          </p>
         </div>
         <a href="cv.html" class="btn btn-solid">Open CV →</a>
       </div>
     </section>
 
-    
     <section id="contact" class="contact">
       <div class="wrap">
         <div class="section-head reveal">
           <div>
-            <span class="section-kicker"><span class="n">05</span> / Contact</span>
+            <span class="section-kicker"
+              ><span class="n">05</span> / Contact</span
+            >
             <h2>Let's talk</h2>
           </div>
         </div>
@@ -220,7 +315,9 @@
 
     <footer>
       <div class="wrap footer-row">
-        <span class="footer-note">Built with curiosity. Still learning, still building.</span>
+        <span class="footer-note"
+          >Built with curiosity. Still learning, still building.</span
+        >
         <div class="footer-links" id="footerLinks"></div>
       </div>
     </footer>
